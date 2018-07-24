@@ -2,23 +2,23 @@
   "errors": [
   ],
   "warnings": [
-    "asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).\nThis can impact web performance.\nAssets: \n  index.browser.js (321 KiB)",
-    "entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.\nEntrypoints:\n  main (321 KiB)\n      index.browser.js\n",
+    "asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).\nThis can impact web performance.\nAssets: \n  index.umd.js (321 KiB)",
+    "entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.\nEntrypoints:\n  main (321 KiB)\n      index.umd.js\n",
     "webpack performance recommendations: \nYou can limit the size of your bundles by using import() or require.ensure to lazy load some parts of your application.\nFor more info visit https://webpack.js.org/guides/code-splitting/"
   ],
   "version": "4.16.1",
-  "hash": "dc051cf6cdff66288c78",
-  "time": 1342,
-  "builtAt": 1532434629820,
+  "hash": "4b1508425cc925935dd6",
+  "time": 7047,
+  "builtAt": 1532442585745,
   "publicPath": "",
   "outputPath": "/Users/harsh/Work/consensys/chainabstractionlayer/dist",
   "assetsByChunkName": {
-    "main": "index.browser.js"
+    "main": "index.umd.js"
   },
   "assets": [
     {
-      "name": "index.browser.js",
-      "size": 328630,
+      "name": "index.umd.js",
+      "size": 328854,
       "chunks": [
         0
       ],
@@ -36,7 +36,7 @@
         0
       ],
       "assets": [
-        "index.browser.js"
+        "index.umd.js"
       ],
       "children": {
       },
@@ -51,7 +51,7 @@
         0
       ],
       "assets": [
-        "index.browser.js"
+        "index.umd.js"
       ],
       "children": {
       },
@@ -71,9 +71,9 @@
         "main"
       ],
       "files": [
-        "index.browser.js"
+        "index.umd.js"
       ],
-      "hash": "4f75f8ae5904d84c1465",
+      "hash": "855456339d30c5299168",
       "siblings": [
       ],
       "parents": [
@@ -4457,9 +4457,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-          "issuerId": 15,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_duplex.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "issuerId": 113,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
           "issuerPath": [
             {
               "id": null,
@@ -4502,9 +4502,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 15,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-              "name": "./node_modules/readable-stream/lib/_stream_duplex.js"
+              "id": 113,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
             }
           ],
           "failed": false,
@@ -5395,9 +5395,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-          "issuerId": 15,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_duplex.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "issuerId": 113,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
           "issuerPath": [
             {
               "id": null,
@@ -5440,9 +5440,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 15,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-              "name": "./node_modules/readable-stream/lib/_stream_duplex.js"
+              "id": 113,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
             }
           ],
           "failed": false,
@@ -7706,9 +7706,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-          "issuerId": 222,
-          "issuerName": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+          "issuerId": 217,
+          "issuerName": "./node_modules/core-js/library/modules/es6.symbol.js",
           "issuerPath": [
             {
               "id": null,
@@ -7746,9 +7746,9 @@
               "name": "./node_modules/core-js/library/fn/symbol/index.js"
             },
             {
-              "id": 222,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-              "name": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js"
+              "id": 217,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+              "name": "./node_modules/core-js/library/modules/es6.symbol.js"
             }
           ],
           "failed": false,
@@ -11829,9 +11829,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-          "issuerId": 71,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "issuerId": 113,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
           "issuerPath": [
             {
               "id": null,
@@ -11874,9 +11874,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 71,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-              "name": "./node_modules/readable-stream/lib/_stream_writable.js"
+              "id": 113,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
             }
           ],
           "failed": false,
@@ -11927,9 +11927,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-          "issuerId": 71,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "issuerId": 113,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
           "issuerPath": [
             {
               "id": null,
@@ -11972,9 +11972,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 71,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-              "name": "./node_modules/readable-stream/lib/_stream_writable.js"
+              "id": 113,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
             }
           ],
           "failed": false,
@@ -28405,9 +28405,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-      "issuerId": 15,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_duplex.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+      "issuerId": 113,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
       "issuerPath": [
         {
           "id": null,
@@ -28450,9 +28450,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 15,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-          "name": "./node_modules/readable-stream/lib/_stream_duplex.js"
+          "id": 113,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
         }
       ],
       "failed": false,
@@ -29334,9 +29334,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-      "issuerId": 15,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_duplex.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+      "issuerId": 113,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
       "issuerPath": [
         {
           "id": null,
@@ -29379,9 +29379,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 15,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_duplex.js",
-          "name": "./node_modules/readable-stream/lib/_stream_duplex.js"
+          "id": 113,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
         }
       ],
       "failed": false,
@@ -31620,9 +31620,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-      "issuerId": 222,
-      "issuerName": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+      "issuerId": 217,
+      "issuerName": "./node_modules/core-js/library/modules/es6.symbol.js",
       "issuerPath": [
         {
           "id": null,
@@ -31660,9 +31660,9 @@
           "name": "./node_modules/core-js/library/fn/symbol/index.js"
         },
         {
-          "id": 222,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-          "name": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js"
+          "id": 217,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+          "name": "./node_modules/core-js/library/modules/es6.symbol.js"
         }
       ],
       "failed": false,
@@ -35694,9 +35694,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-      "issuerId": 71,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+      "issuerId": 113,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
       "issuerPath": [
         {
           "id": null,
@@ -35739,9 +35739,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 71,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-          "name": "./node_modules/readable-stream/lib/_stream_writable.js"
+          "id": 113,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
         }
       ],
       "failed": false,
@@ -35791,9 +35791,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-      "issuerId": 71,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+      "issuerId": 113,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
       "issuerPath": [
         {
           "id": null,
@@ -35836,9 +35836,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 71,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
-          "name": "./node_modules/readable-stream/lib/_stream_writable.js"
+          "id": 113,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
         }
       ],
       "failed": false,
