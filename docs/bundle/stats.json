@@ -7,9 +7,9 @@
     "webpack performance recommendations: \nYou can limit the size of your bundles by using import() or require.ensure to lazy load some parts of your application.\nFor more info visit https://webpack.js.org/guides/code-splitting/"
   ],
   "version": "4.16.1",
-  "hash": "4ce7079eb610f1fa41fb",
-  "time": 5830,
-  "builtAt": 1532500815845,
+  "hash": "96dccd181f489073b8c9",
+  "time": 1624,
+  "builtAt": 1532519648434,
   "publicPath": "",
   "outputPath": "/Users/harsh/Work/consensys/chainabstractionlayer/dist",
   "assetsByChunkName": {
@@ -18,7 +18,7 @@
   "assets": [
     {
       "name": "index.umd.js",
-      "size": 329917,
+      "size": 329925,
       "chunks": [
         0
       ],
@@ -66,14 +66,14 @@
       "rendered": true,
       "initial": true,
       "entry": true,
-      "size": 883563,
+      "size": 883437,
       "names": [
         "main"
       ],
       "files": [
         "index.umd.js"
       ],
-      "hash": "d28f73b08d8d4b53b568",
+      "hash": "84ef0d927afca6caa769",
       "siblings": [
       ],
       "parents": [
@@ -537,9 +537,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "issuerId": 212,
-          "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+          "issuerId": 62,
+          "issuerName": "./node_modules/core-js/library/modules/web.dom.iterable.js",
           "issuerPath": [
             {
               "id": null,
@@ -572,9 +572,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 212,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-              "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+              "id": 62,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+              "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
             }
           ],
           "failed": false,
@@ -733,9 +733,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-          "issuerId": 204,
-          "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+          "issuerId": 62,
+          "issuerName": "./node_modules/core-js/library/modules/web.dom.iterable.js",
           "issuerPath": [
             {
               "id": null,
@@ -768,9 +768,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 204,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-              "name": "./node_modules/core-js/library/modules/es6.promise.js"
+              "id": 62,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+              "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
             }
           ],
           "failed": false,
@@ -1419,9 +1419,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "issuerId": 212,
-          "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "issuerId": 204,
+          "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
           "issuerPath": [
             {
               "id": null,
@@ -1454,9 +1454,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 212,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-              "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+              "id": 204,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+              "name": "./node_modules/core-js/library/modules/es6.promise.js"
             }
           ],
           "failed": false,
@@ -1773,9 +1773,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 39,
@@ -2071,9 +2071,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 39,
@@ -2484,9 +2484,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 212,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-              "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+              "id": 204,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+              "name": "./node_modules/core-js/library/modules/es6.promise.js"
             },
             {
               "id": 7,
@@ -3051,9 +3051,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-sap.js",
-          "issuerId": 110,
-          "issuerName": "./node_modules/core-js/library/modules/_object-sap.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-assign.js",
+          "issuerId": 248,
+          "issuerName": "./node_modules/core-js/library/modules/_object-assign.js",
           "issuerPath": [
             {
               "id": null,
@@ -3071,29 +3071,29 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
-              "id": 225,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/babel-runtime/core-js/object/get-prototype-of.js",
-              "name": "./node_modules/babel-runtime/core-js/object/get-prototype-of.js"
+              "id": 71,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/babel-runtime/core-js/object/assign.js",
+              "name": "./node_modules/babel-runtime/core-js/object/assign.js"
             },
             {
-              "id": 226,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/fn/object/get-prototype-of.js",
-              "name": "./node_modules/core-js/library/fn/object/get-prototype-of.js"
+              "id": 246,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/fn/object/assign.js",
+              "name": "./node_modules/core-js/library/fn/object/assign.js"
             },
             {
-              "id": 227,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.object.get-prototype-of.js",
-              "name": "./node_modules/core-js/library/modules/es6.object.get-prototype-of.js"
+              "id": 247,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.object.assign.js",
+              "name": "./node_modules/core-js/library/modules/es6.object.assign.js"
             },
             {
-              "id": 110,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-sap.js",
-              "name": "./node_modules/core-js/library/modules/_object-sap.js"
+              "id": 248,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-assign.js",
+              "name": "./node_modules/core-js/library/modules/_object-assign.js"
             }
           ],
           "failed": false,
@@ -3309,9 +3309,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha.js",
-          "issuerId": 277,
-          "issuerName": "./node_modules/sha.js/sha.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha1.js",
+          "issuerId": 278,
+          "issuerName": "./node_modules/sha.js/sha1.js",
           "issuerPath": [
             {
               "id": null,
@@ -3344,9 +3344,9 @@
               "name": "./node_modules/sha.js/index.js"
             },
             {
-              "id": 277,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha.js",
-              "name": "./node_modules/sha.js/sha.js"
+              "id": 278,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha1.js",
+              "name": "./node_modules/sha.js/sha1.js"
             }
           ],
           "failed": false,
@@ -4457,9 +4457,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "issuerId": 113,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "issuerId": 73,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
           "issuerPath": [
             {
               "id": null,
@@ -4502,9 +4502,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 113,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+              "id": 73,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_writable.js"
             }
           ],
           "failed": false,
@@ -4582,9 +4582,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isFunction.js",
-          "issuerId": 16,
-          "issuerName": "./node_modules/lodash/isFunction.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isString.js",
+          "issuerId": 119,
+          "issuerName": "./node_modules/lodash/isString.js",
           "issuerPath": [
             {
               "id": null,
@@ -4592,9 +4592,9 @@
               "name": "./src/index.js"
             },
             {
-              "id": 16,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isFunction.js",
-              "name": "./node_modules/lodash/isFunction.js"
+              "id": 119,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isString.js",
+              "name": "./node_modules/lodash/isString.js"
             }
           ],
           "failed": false,
@@ -4905,9 +4905,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 204,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-              "name": "./node_modules/core-js/library/modules/es6.promise.js"
+              "id": 62,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+              "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
             },
             {
               "id": 3,
@@ -5198,9 +5198,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "issuerId": 45,
-          "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "issuerId": 126,
+          "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
           "issuerPath": [
             {
               "id": null,
@@ -5218,9 +5218,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             }
           ],
           "failed": false,
@@ -5289,9 +5289,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "issuerId": 45,
-          "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "issuerId": 126,
+          "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
           "issuerPath": [
             {
               "id": null,
@@ -5309,9 +5309,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             }
           ],
           "failed": false,
@@ -5476,9 +5476,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "issuerId": 113,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "issuerId": 73,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
           "issuerPath": [
             {
               "id": null,
@@ -5521,9 +5521,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 113,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+              "id": 73,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_writable.js"
             }
           ],
           "failed": false,
@@ -5696,7 +5696,7 @@
               "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "type": "harmony side effect evaluation",
               "userRequest": "./BitcoinRPCProvider",
-              "loc": "23:0-54"
+              "loc": "25:0-54"
             },
             {
               "moduleId": 125,
@@ -5705,7 +5705,7 @@
               "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "type": "harmony import specifier",
               "userRequest": "./BitcoinRPCProvider",
-              "loc": "172:2-20"
+              "loc": "171:2-20"
             },
             {
               "moduleId": 283,
@@ -5872,8 +5872,8 @@
               "module": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "type": "harmony side effect evaluation",
-              "userRequest": "@ledgerhq/hw-transport-u2f",
-              "loc": "24:0-51"
+              "userRequest": "@alias/ledger-transport",
+              "loc": "23:0-48"
             },
             {
               "moduleId": 125,
@@ -5881,8 +5881,8 @@
               "module": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "type": "harmony import specifier",
-              "userRequest": "@ledgerhq/hw-transport-u2f",
-              "loc": "61:23-32"
+              "userRequest": "@alias/ledger-transport",
+              "loc": "60:23-32"
             },
             {
               "moduleId": 127,
@@ -5890,8 +5890,8 @@
               "module": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "type": "harmony side effect evaluation",
-              "userRequest": "@ledgerhq/hw-transport-u2f",
-              "loc": "24:0-51"
+              "userRequest": "@alias/ledger-transport",
+              "loc": "23:0-48"
             },
             {
               "moduleId": 127,
@@ -5899,8 +5899,8 @@
               "module": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "type": "harmony import specifier",
-              "userRequest": "@ledgerhq/hw-transport-u2f",
-              "loc": "61:23-32"
+              "userRequest": "@alias/ledger-transport",
+              "loc": "60:23-32"
             }
           ],
           "usedExports": [
@@ -5956,7 +5956,7 @@
               "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "type": "harmony side effect evaluation",
               "userRequest": "./EthereumRPCProvider",
-              "loc": "23:0-56"
+              "loc": "25:0-56"
             },
             {
               "moduleId": 127,
@@ -5965,7 +5965,7 @@
               "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "type": "harmony import specifier",
               "userRequest": "./EthereumRPCProvider",
-              "loc": "172:2-21"
+              "loc": "171:2-21"
             },
             {
               "moduleId": 283,
@@ -7219,9 +7219,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 204,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-              "name": "./node_modules/core-js/library/modules/es6.promise.js"
+              "id": 62,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+              "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
             },
             {
               "id": 3,
@@ -7863,9 +7863,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-          "issuerId": 223,
-          "issuerName": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+          "issuerId": 218,
+          "issuerName": "./node_modules/core-js/library/modules/es6.symbol.js",
           "issuerPath": [
             {
               "id": null,
@@ -7903,9 +7903,9 @@
               "name": "./node_modules/core-js/library/fn/symbol/index.js"
             },
             {
-              "id": 223,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-              "name": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js"
+              "id": 218,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+              "name": "./node_modules/core-js/library/modules/es6.symbol.js"
             }
           ],
           "failed": false,
@@ -8067,9 +8067,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "issuerId": 45,
-          "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "issuerId": 126,
+          "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
           "issuerPath": [
             {
               "id": null,
@@ -8087,9 +8087,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             }
           ],
           "failed": false,
@@ -8149,9 +8149,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "issuerId": 45,
-          "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "issuerId": 126,
+          "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
           "issuerPath": [
             {
               "id": null,
@@ -8169,9 +8169,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             }
           ],
           "failed": false,
@@ -10064,9 +10064,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 39,
@@ -10881,9 +10881,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "issuerId": 212,
-          "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "issuerId": 204,
+          "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
           "issuerPath": [
             {
               "id": null,
@@ -10916,9 +10916,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 212,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-              "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+              "id": 204,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+              "name": "./node_modules/core-js/library/modules/es6.promise.js"
             }
           ],
           "failed": false,
@@ -11145,9 +11145,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "issuerId": 212,
-          "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "issuerId": 204,
+          "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
           "issuerPath": [
             {
               "id": null,
@@ -11180,9 +11180,9 @@
               "name": "./node_modules/core-js/library/fn/promise.js"
             },
             {
-              "id": 212,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-              "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+              "id": 204,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+              "name": "./node_modules/core-js/library/modules/es6.promise.js"
             }
           ],
           "failed": false,
@@ -11854,9 +11854,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "issuerId": 113,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "issuerId": 73,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
           "issuerPath": [
             {
               "id": null,
@@ -11899,9 +11899,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 113,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+              "id": 73,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_writable.js"
             }
           ],
           "failed": false,
@@ -11952,9 +11952,9 @@
           "chunks": [
             0
           ],
-          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "issuerId": 113,
-          "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+          "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "issuerId": 73,
+          "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
           "issuerPath": [
             {
               "id": null,
@@ -11997,9 +11997,9 @@
               "name": "./node_modules/readable-stream/readable-browser.js"
             },
             {
-              "id": 113,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-              "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+              "id": 73,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+              "name": "./node_modules/readable-stream/lib/_stream_writable.js"
             }
           ],
           "failed": false,
@@ -12689,7 +12689,7 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "index": 100,
           "index2": 275,
-          "size": 7267,
+          "size": 7204,
           "cacheable": true,
           "built": true,
           "optional": false,
@@ -12747,8 +12747,8 @@
             "ModuleConcatenation bailout: Module uses injected variables (Buffer)"
           ],
           "depth": 2,
-          "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport BitcoinRPCProvider from './BitcoinRPCProvider';\nimport Transport from '@ledgerhq/hw-transport-u2f'; // import Transport from '@ledgerhq/hw-transport-node-hid'\n\nimport LedgerBtc from '@ledgerhq/hw-app-btc';\n\nvar BitcoinLedgerProvider =\n/*#__PURE__*/\nfunction (_BitcoinRPCProvider) {\n  _inherits(BitcoinLedgerProvider, _BitcoinRPCProvider);\n\n  function BitcoinLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, BitcoinLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(BitcoinLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerBtc = false;\n    _this._derivationPath = \"44'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(BitcoinLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerBtc) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerBtc = new LedgerBtc(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, bitcoinAddress;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerBtc.getWalletPublicKey(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                bitcoinAddress = _ref.bitcoinAddress;\n                return _context3.abrupt(\"return\", [bitcoinAddress]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message, from) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerBtc.signMessageNew(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2, _x3) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return BitcoinLedgerProvider;\n}(BitcoinRPCProvider);\n\nexport { BitcoinLedgerProvider as default };",
-          "parsedSrc": "function(e,t,r){\"use strict\";(function(e){r.d(t,\"a\",function(){return v});var n=r(43),i=r(45),o=r.n(i),a=r(126),s=r.n(a);function u(e){return(u=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e})(e)}function c(e,t,r,n,i,o,a){try{var s=e[o](a),u=s.value}catch(e){return void r(e)}s.done?t(u):Promise.resolve(u).then(n,i)}function f(e){return function(){var t=this,r=arguments;return new Promise(function(n,i){var o=e.apply(t,r);function a(e){c(o,n,i,a,s,\"next\",e)}function s(e){c(o,n,i,a,s,\"throw\",e)}a(void 0)})}}function l(e,t){for(var r=0;r<t.length;r++){var n=t[r];n.enumerable=n.enumerable||!1,n.configurable=!0,\"value\"in n&&(n.writable=!0),Object.defineProperty(e,n.key,n)}}function h(e,t){return!t||\"object\"!==u(t)&&\"function\"!=typeof t?function(e){if(void 0===e)throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\");return e}(e):t}function p(e){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(e){return e.__proto__||Object.getPrototypeOf(e)})(e)}function d(e,t){return(d=Object.setPrototypeOf||function(e,t){return e.__proto__=t,e})(e,t)}var v=function(t){function r(e,t,n){var i;return function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,r),(i=h(this,p(r).call(this,e,t,n)))._ledgerBtc=!1,i._derivationPath=\"44'/0'/0'/0\",i}return function(e,t){if(\"function\"!=typeof t&&null!==t)throw new TypeError(\"Super expression must either be null or a function\");e.prototype=Object.create(t&&t.prototype,{constructor:{value:e,writable:!0,configurable:!0}}),t&&d(e,t)}(r,n[\"a\"]),function(e,t,r){t&&l(e.prototype,t),r&&l(e,r)}(r,[{key:\"_connectToLedger\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:if(this._ledgerBtc){e.next=5;break}return e.next=3,o.a.create();case 3:t=e.sent,this._ledgerBtc=new s.a(t);case 5:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"_updateDerivationPath\",value:function(){var e=f(regeneratorRuntime.mark(function e(t){return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:this._derivationPath=t;case 1:case\"end\":return e.stop()}},e,this)}));return function(t){return e.apply(this,arguments)}}()},{key:\"getAddresses\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t,r;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:return e.next=2,this._connectToLedger();case 2:return e.next=4,this._ledgerBtc.getWalletPublicKey(this._derivationPath);case 4:return t=e.sent,r=t.bitcoinAddress,e.abrupt(\"return\",[r]);case 7:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"signMessage\",value:function(){var t=f(regeneratorRuntime.mark(function t(r,n){var i;return regeneratorRuntime.wrap(function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,this._connectToLedger();case 2:return i=e.from(r).toString(\"hex\"),t.abrupt(\"return\",this._ledgerBtc.signMessageNew(this._derivationPath,i));case 4:case\"end\":return t.stop()}},t,this)}));return function(e,r){return t.apply(this,arguments)}}()}]),r}()}).call(this,r(6).Buffer)}"
+          "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport Transport from '@alias/ledger-transport';\nimport LedgerBtc from '@ledgerhq/hw-app-btc';\nimport BitcoinRPCProvider from './BitcoinRPCProvider';\n\nvar BitcoinLedgerProvider =\n/*#__PURE__*/\nfunction (_BitcoinRPCProvider) {\n  _inherits(BitcoinLedgerProvider, _BitcoinRPCProvider);\n\n  function BitcoinLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, BitcoinLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(BitcoinLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerBtc = false;\n    _this._derivationPath = \"44'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(BitcoinLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerBtc) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerBtc = new LedgerBtc(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, bitcoinAddress;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerBtc.getWalletPublicKey(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                bitcoinAddress = _ref.bitcoinAddress;\n                return _context3.abrupt(\"return\", [bitcoinAddress]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message, from) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerBtc.signMessageNew(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2, _x3) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return BitcoinLedgerProvider;\n}(BitcoinRPCProvider);\n\nexport { BitcoinLedgerProvider as default };",
+          "parsedSrc": "function(e,t,r){\"use strict\";(function(e){r.d(t,\"a\",function(){return v});var n=r(45),i=r.n(n),o=r(126),a=r.n(o),s=r(43);function u(e){return(u=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e})(e)}function c(e,t,r,n,i,o,a){try{var s=e[o](a),u=s.value}catch(e){return void r(e)}s.done?t(u):Promise.resolve(u).then(n,i)}function f(e){return function(){var t=this,r=arguments;return new Promise(function(n,i){var o=e.apply(t,r);function a(e){c(o,n,i,a,s,\"next\",e)}function s(e){c(o,n,i,a,s,\"throw\",e)}a(void 0)})}}function l(e,t){for(var r=0;r<t.length;r++){var n=t[r];n.enumerable=n.enumerable||!1,n.configurable=!0,\"value\"in n&&(n.writable=!0),Object.defineProperty(e,n.key,n)}}function h(e,t){return!t||\"object\"!==u(t)&&\"function\"!=typeof t?function(e){if(void 0===e)throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\");return e}(e):t}function p(e){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(e){return e.__proto__||Object.getPrototypeOf(e)})(e)}function d(e,t){return(d=Object.setPrototypeOf||function(e,t){return e.__proto__=t,e})(e,t)}var v=function(t){function r(e,t,n){var i;return function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,r),(i=h(this,p(r).call(this,e,t,n)))._ledgerBtc=!1,i._derivationPath=\"44'/0'/0'/0\",i}return function(e,t){if(\"function\"!=typeof t&&null!==t)throw new TypeError(\"Super expression must either be null or a function\");e.prototype=Object.create(t&&t.prototype,{constructor:{value:e,writable:!0,configurable:!0}}),t&&d(e,t)}(r,s[\"a\"]),function(e,t,r){t&&l(e.prototype,t),r&&l(e,r)}(r,[{key:\"_connectToLedger\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:if(this._ledgerBtc){e.next=5;break}return e.next=3,i.a.create();case 3:t=e.sent,this._ledgerBtc=new a.a(t);case 5:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"_updateDerivationPath\",value:function(){var e=f(regeneratorRuntime.mark(function e(t){return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:this._derivationPath=t;case 1:case\"end\":return e.stop()}},e,this)}));return function(t){return e.apply(this,arguments)}}()},{key:\"getAddresses\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t,r;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:return e.next=2,this._connectToLedger();case 2:return e.next=4,this._ledgerBtc.getWalletPublicKey(this._derivationPath);case 4:return t=e.sent,r=t.bitcoinAddress,e.abrupt(\"return\",[r]);case 7:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"signMessage\",value:function(){var t=f(regeneratorRuntime.mark(function t(r,n){var i;return regeneratorRuntime.wrap(function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,this._connectToLedger();case 2:return i=e.from(r).toString(\"hex\"),t.abrupt(\"return\",this._ledgerBtc.signMessageNew(this._derivationPath,i));case 4:case\"end\":return t.stop()}},t,this)}));return function(e,r){return t.apply(this,arguments)}}()}]),r}()}).call(this,r(6).Buffer)}"
         },
         {
           "id": 126,
@@ -12797,7 +12797,7 @@
               "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "type": "harmony side effect evaluation",
               "userRequest": "@ledgerhq/hw-app-btc",
-              "loc": "26:0-45"
+              "loc": "24:0-45"
             },
             {
               "moduleId": 125,
@@ -12806,7 +12806,7 @@
               "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
               "type": "harmony import specifier",
               "userRequest": "@ledgerhq/hw-app-btc",
-              "loc": "65:38-47"
+              "loc": "64:38-47"
             }
           ],
           "usedExports": [
@@ -12826,7 +12826,7 @@
           "name": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "index": 279,
           "index2": 279,
-          "size": 7242,
+          "size": 7179,
           "cacheable": true,
           "built": true,
           "optional": false,
@@ -12884,8 +12884,8 @@
             "ModuleConcatenation bailout: Module uses injected variables (Buffer)"
           ],
           "depth": 2,
-          "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport EthereumRPCProvider from './EthereumRPCProvider';\nimport Transport from '@ledgerhq/hw-transport-u2f'; // import Transport from '@ledgerhq/hw-transport-node-hid'\n\nimport LedgerEth from '@ledgerhq/hw-app-eth';\n\nvar EthereumLedgerProvider =\n/*#__PURE__*/\nfunction (_EthereumRPCProvider) {\n  _inherits(EthereumLedgerProvider, _EthereumRPCProvider);\n\n  function EthereumLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, EthereumLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(EthereumLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerEth = false;\n    _this._derivationPath = \"44'/60'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(EthereumLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerEth) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerEth = new LedgerEth(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, address;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerEth.getAddress(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                address = _ref.address;\n                return _context3.abrupt(\"return\", [address]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerEth.signPersonalMessage(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return EthereumLedgerProvider;\n}(EthereumRPCProvider);\n\nexport { EthereumLedgerProvider as default };",
-          "parsedSrc": "function(e,t,r){\"use strict\";(function(e){r.d(t,\"a\",function(){return v});var n=r(46),i=r(45),o=r.n(i),a=r(128),s=r.n(a);function u(e){return(u=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e})(e)}function c(e,t,r,n,i,o,a){try{var s=e[o](a),u=s.value}catch(e){return void r(e)}s.done?t(u):Promise.resolve(u).then(n,i)}function f(e){return function(){var t=this,r=arguments;return new Promise(function(n,i){var o=e.apply(t,r);function a(e){c(o,n,i,a,s,\"next\",e)}function s(e){c(o,n,i,a,s,\"throw\",e)}a(void 0)})}}function l(e,t){for(var r=0;r<t.length;r++){var n=t[r];n.enumerable=n.enumerable||!1,n.configurable=!0,\"value\"in n&&(n.writable=!0),Object.defineProperty(e,n.key,n)}}function h(e,t){return!t||\"object\"!==u(t)&&\"function\"!=typeof t?function(e){if(void 0===e)throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\");return e}(e):t}function p(e){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(e){return e.__proto__||Object.getPrototypeOf(e)})(e)}function d(e,t){return(d=Object.setPrototypeOf||function(e,t){return e.__proto__=t,e})(e,t)}var v=function(t){function r(e,t,n){var i;return function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,r),(i=h(this,p(r).call(this,e,t,n)))._ledgerEth=!1,i._derivationPath=\"44'/60'/0'/0'/0\",i}return function(e,t){if(\"function\"!=typeof t&&null!==t)throw new TypeError(\"Super expression must either be null or a function\");e.prototype=Object.create(t&&t.prototype,{constructor:{value:e,writable:!0,configurable:!0}}),t&&d(e,t)}(r,n[\"a\"]),function(e,t,r){t&&l(e.prototype,t),r&&l(e,r)}(r,[{key:\"_connectToLedger\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:if(this._ledgerEth){e.next=5;break}return e.next=3,o.a.create();case 3:t=e.sent,this._ledgerEth=new s.a(t);case 5:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"_updateDerivationPath\",value:function(){var e=f(regeneratorRuntime.mark(function e(t){return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:this._derivationPath=t;case 1:case\"end\":return e.stop()}},e,this)}));return function(t){return e.apply(this,arguments)}}()},{key:\"getAddresses\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t,r;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:return e.next=2,this._connectToLedger();case 2:return e.next=4,this._ledgerEth.getAddress(this._derivationPath);case 4:return t=e.sent,r=t.address,e.abrupt(\"return\",[r]);case 7:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"signMessage\",value:function(){var t=f(regeneratorRuntime.mark(function t(r){var n;return regeneratorRuntime.wrap(function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,this._connectToLedger();case 2:return n=e.from(r).toString(\"hex\"),t.abrupt(\"return\",this._ledgerEth.signPersonalMessage(this._derivationPath,n));case 4:case\"end\":return t.stop()}},t,this)}));return function(e){return t.apply(this,arguments)}}()}]),r}()}).call(this,r(6).Buffer)}"
+          "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport Transport from '@alias/ledger-transport';\nimport LedgerEth from '@ledgerhq/hw-app-eth';\nimport EthereumRPCProvider from './EthereumRPCProvider';\n\nvar EthereumLedgerProvider =\n/*#__PURE__*/\nfunction (_EthereumRPCProvider) {\n  _inherits(EthereumLedgerProvider, _EthereumRPCProvider);\n\n  function EthereumLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, EthereumLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(EthereumLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerEth = false;\n    _this._derivationPath = \"44'/60'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(EthereumLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerEth) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerEth = new LedgerEth(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, address;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerEth.getAddress(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                address = _ref.address;\n                return _context3.abrupt(\"return\", [address]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerEth.signPersonalMessage(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return EthereumLedgerProvider;\n}(EthereumRPCProvider);\n\nexport { EthereumLedgerProvider as default };",
+          "parsedSrc": "function(e,t,r){\"use strict\";(function(e){r.d(t,\"a\",function(){return v});var n=r(45),i=r.n(n),o=r(128),a=r.n(o),s=r(46);function u(e){return(u=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e})(e)}function c(e,t,r,n,i,o,a){try{var s=e[o](a),u=s.value}catch(e){return void r(e)}s.done?t(u):Promise.resolve(u).then(n,i)}function f(e){return function(){var t=this,r=arguments;return new Promise(function(n,i){var o=e.apply(t,r);function a(e){c(o,n,i,a,s,\"next\",e)}function s(e){c(o,n,i,a,s,\"throw\",e)}a(void 0)})}}function l(e,t){for(var r=0;r<t.length;r++){var n=t[r];n.enumerable=n.enumerable||!1,n.configurable=!0,\"value\"in n&&(n.writable=!0),Object.defineProperty(e,n.key,n)}}function h(e,t){return!t||\"object\"!==u(t)&&\"function\"!=typeof t?function(e){if(void 0===e)throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\");return e}(e):t}function p(e){return(p=Object.setPrototypeOf?Object.getPrototypeOf:function(e){return e.__proto__||Object.getPrototypeOf(e)})(e)}function d(e,t){return(d=Object.setPrototypeOf||function(e,t){return e.__proto__=t,e})(e,t)}var v=function(t){function r(e,t,n){var i;return function(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}(this,r),(i=h(this,p(r).call(this,e,t,n)))._ledgerEth=!1,i._derivationPath=\"44'/60'/0'/0'/0\",i}return function(e,t){if(\"function\"!=typeof t&&null!==t)throw new TypeError(\"Super expression must either be null or a function\");e.prototype=Object.create(t&&t.prototype,{constructor:{value:e,writable:!0,configurable:!0}}),t&&d(e,t)}(r,s[\"a\"]),function(e,t,r){t&&l(e.prototype,t),r&&l(e,r)}(r,[{key:\"_connectToLedger\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:if(this._ledgerEth){e.next=5;break}return e.next=3,i.a.create();case 3:t=e.sent,this._ledgerEth=new a.a(t);case 5:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"_updateDerivationPath\",value:function(){var e=f(regeneratorRuntime.mark(function e(t){return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:this._derivationPath=t;case 1:case\"end\":return e.stop()}},e,this)}));return function(t){return e.apply(this,arguments)}}()},{key:\"getAddresses\",value:function(){var e=f(regeneratorRuntime.mark(function e(){var t,r;return regeneratorRuntime.wrap(function(e){for(;;)switch(e.prev=e.next){case 0:return e.next=2,this._connectToLedger();case 2:return e.next=4,this._ledgerEth.getAddress(this._derivationPath);case 4:return t=e.sent,r=t.address,e.abrupt(\"return\",[r]);case 7:case\"end\":return e.stop()}},e,this)}));return function(){return e.apply(this,arguments)}}()},{key:\"signMessage\",value:function(){var t=f(regeneratorRuntime.mark(function t(r){var n;return regeneratorRuntime.wrap(function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,this._connectToLedger();case 2:return n=e.from(r).toString(\"hex\"),t.abrupt(\"return\",this._ledgerEth.signPersonalMessage(this._derivationPath,n));case 4:case\"end\":return t.stop()}},t,this)}));return function(e){return t.apply(this,arguments)}}()}]),r}()}).call(this,r(6).Buffer)}"
         },
         {
           "id": 128,
@@ -12934,7 +12934,7 @@
               "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "type": "harmony side effect evaluation",
               "userRequest": "@ledgerhq/hw-app-eth",
-              "loc": "26:0-45"
+              "loc": "24:0-45"
             },
             {
               "moduleId": 127,
@@ -12943,7 +12943,7 @@
               "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
               "type": "harmony import specifier",
               "userRequest": "@ledgerhq/hw-app-eth",
-              "loc": "65:38-47"
+              "loc": "64:38-47"
             }
           ],
           "usedExports": [
@@ -19882,9 +19882,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 69,
@@ -19951,9 +19951,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 69,
@@ -20089,9 +20089,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 39,
@@ -20158,9 +20158,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 39,
@@ -20232,9 +20232,9 @@
               "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
             },
             {
-              "id": 45,
-              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-              "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+              "id": 126,
+              "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+              "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
             },
             {
               "id": 39,
@@ -24600,9 +24600,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-      "issuerId": 212,
-      "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+      "issuerId": 62,
+      "issuerName": "./node_modules/core-js/library/modules/web.dom.iterable.js",
       "issuerPath": [
         {
           "id": null,
@@ -24635,9 +24635,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 212,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+          "id": 62,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+          "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
         }
       ],
       "failed": false,
@@ -24795,9 +24795,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-      "issuerId": 204,
-      "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+      "issuerId": 62,
+      "issuerName": "./node_modules/core-js/library/modules/web.dom.iterable.js",
       "issuerPath": [
         {
           "id": null,
@@ -24830,9 +24830,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 204,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-          "name": "./node_modules/core-js/library/modules/es6.promise.js"
+          "id": 62,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+          "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
         }
       ],
       "failed": false,
@@ -25477,9 +25477,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-      "issuerId": 212,
-      "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+      "issuerId": 204,
+      "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
       "issuerPath": [
         {
           "id": null,
@@ -25512,9 +25512,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 212,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+          "id": 204,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "name": "./node_modules/core-js/library/modules/es6.promise.js"
         }
       ],
       "failed": false,
@@ -25829,9 +25829,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 39,
@@ -26125,9 +26125,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 39,
@@ -26535,9 +26535,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 212,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+          "id": 204,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "name": "./node_modules/core-js/library/modules/es6.promise.js"
         },
         {
           "id": 7,
@@ -27097,9 +27097,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-sap.js",
-      "issuerId": 110,
-      "issuerName": "./node_modules/core-js/library/modules/_object-sap.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-assign.js",
+      "issuerId": 248,
+      "issuerName": "./node_modules/core-js/library/modules/_object-assign.js",
       "issuerPath": [
         {
           "id": null,
@@ -27117,29 +27117,29 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
-          "id": 225,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/babel-runtime/core-js/object/get-prototype-of.js",
-          "name": "./node_modules/babel-runtime/core-js/object/get-prototype-of.js"
+          "id": 71,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/babel-runtime/core-js/object/assign.js",
+          "name": "./node_modules/babel-runtime/core-js/object/assign.js"
         },
         {
-          "id": 226,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/fn/object/get-prototype-of.js",
-          "name": "./node_modules/core-js/library/fn/object/get-prototype-of.js"
+          "id": 246,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/fn/object/assign.js",
+          "name": "./node_modules/core-js/library/fn/object/assign.js"
         },
         {
-          "id": 227,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.object.get-prototype-of.js",
-          "name": "./node_modules/core-js/library/modules/es6.object.get-prototype-of.js"
+          "id": 247,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.object.assign.js",
+          "name": "./node_modules/core-js/library/modules/es6.object.assign.js"
         },
         {
-          "id": 110,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-sap.js",
-          "name": "./node_modules/core-js/library/modules/_object-sap.js"
+          "id": 248,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/_object-assign.js",
+          "name": "./node_modules/core-js/library/modules/_object-assign.js"
         }
       ],
       "failed": false,
@@ -27353,9 +27353,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha.js",
-      "issuerId": 277,
-      "issuerName": "./node_modules/sha.js/sha.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha1.js",
+      "issuerId": 278,
+      "issuerName": "./node_modules/sha.js/sha1.js",
       "issuerPath": [
         {
           "id": null,
@@ -27388,9 +27388,9 @@
           "name": "./node_modules/sha.js/index.js"
         },
         {
-          "id": 277,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha.js",
-          "name": "./node_modules/sha.js/sha.js"
+          "id": 278,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/sha.js/sha1.js",
+          "name": "./node_modules/sha.js/sha1.js"
         }
       ],
       "failed": false,
@@ -28491,9 +28491,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-      "issuerId": 113,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+      "issuerId": 73,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
       "issuerPath": [
         {
           "id": null,
@@ -28536,9 +28536,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 113,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+          "id": 73,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_writable.js"
         }
       ],
       "failed": false,
@@ -28615,9 +28615,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isFunction.js",
-      "issuerId": 16,
-      "issuerName": "./node_modules/lodash/isFunction.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isString.js",
+      "issuerId": 119,
+      "issuerName": "./node_modules/lodash/isString.js",
       "issuerPath": [
         {
           "id": null,
@@ -28625,9 +28625,9 @@
           "name": "./src/index.js"
         },
         {
-          "id": 16,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isFunction.js",
-          "name": "./node_modules/lodash/isFunction.js"
+          "id": 119,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/lodash/isString.js",
+          "name": "./node_modules/lodash/isString.js"
         }
       ],
       "failed": false,
@@ -28935,9 +28935,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 204,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-          "name": "./node_modules/core-js/library/modules/es6.promise.js"
+          "id": 62,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+          "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
         },
         {
           "id": 3,
@@ -29225,9 +29225,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-      "issuerId": 45,
-      "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+      "issuerId": 126,
+      "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
       "issuerPath": [
         {
           "id": null,
@@ -29245,9 +29245,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         }
       ],
       "failed": false,
@@ -29315,9 +29315,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-      "issuerId": 45,
-      "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+      "issuerId": 126,
+      "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
       "issuerPath": [
         {
           "id": null,
@@ -29335,9 +29335,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         }
       ],
       "failed": false,
@@ -29500,9 +29500,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-      "issuerId": 113,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+      "issuerId": 73,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
       "issuerPath": [
         {
           "id": null,
@@ -29545,9 +29545,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 113,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+          "id": 73,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_writable.js"
         }
       ],
       "failed": false,
@@ -29718,7 +29718,7 @@
           "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "type": "harmony side effect evaluation",
           "userRequest": "./BitcoinRPCProvider",
-          "loc": "23:0-54"
+          "loc": "25:0-54"
         },
         {
           "moduleId": 125,
@@ -29727,7 +29727,7 @@
           "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "type": "harmony import specifier",
           "userRequest": "./BitcoinRPCProvider",
-          "loc": "172:2-20"
+          "loc": "171:2-20"
         },
         {
           "moduleId": 283,
@@ -29892,8 +29892,8 @@
           "module": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "type": "harmony side effect evaluation",
-          "userRequest": "@ledgerhq/hw-transport-u2f",
-          "loc": "24:0-51"
+          "userRequest": "@alias/ledger-transport",
+          "loc": "23:0-48"
         },
         {
           "moduleId": 125,
@@ -29901,8 +29901,8 @@
           "module": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "type": "harmony import specifier",
-          "userRequest": "@ledgerhq/hw-transport-u2f",
-          "loc": "61:23-32"
+          "userRequest": "@alias/ledger-transport",
+          "loc": "60:23-32"
         },
         {
           "moduleId": 127,
@@ -29910,8 +29910,8 @@
           "module": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "type": "harmony side effect evaluation",
-          "userRequest": "@ledgerhq/hw-transport-u2f",
-          "loc": "24:0-51"
+          "userRequest": "@alias/ledger-transport",
+          "loc": "23:0-48"
         },
         {
           "moduleId": 127,
@@ -29919,8 +29919,8 @@
           "module": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "type": "harmony import specifier",
-          "userRequest": "@ledgerhq/hw-transport-u2f",
-          "loc": "61:23-32"
+          "userRequest": "@alias/ledger-transport",
+          "loc": "60:23-32"
         }
       ],
       "usedExports": [
@@ -29975,7 +29975,7 @@
           "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "type": "harmony side effect evaluation",
           "userRequest": "./EthereumRPCProvider",
-          "loc": "23:0-56"
+          "loc": "25:0-56"
         },
         {
           "moduleId": 127,
@@ -29984,7 +29984,7 @@
           "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "type": "harmony import specifier",
           "userRequest": "./EthereumRPCProvider",
-          "loc": "172:2-21"
+          "loc": "171:2-21"
         },
         {
           "moduleId": 283,
@@ -31224,9 +31224,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 204,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
-          "name": "./node_modules/core-js/library/modules/es6.promise.js"
+          "id": 62,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/web.dom.iterable.js",
+          "name": "./node_modules/core-js/library/modules/web.dom.iterable.js"
         },
         {
           "id": 3,
@@ -31861,9 +31861,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-      "issuerId": 223,
-      "issuerName": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+      "issuerId": 218,
+      "issuerName": "./node_modules/core-js/library/modules/es6.symbol.js",
       "issuerPath": [
         {
           "id": null,
@@ -31901,9 +31901,9 @@
           "name": "./node_modules/core-js/library/fn/symbol/index.js"
         },
         {
-          "id": 223,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.symbol.async-iterator.js",
-          "name": "./node_modules/core-js/library/modules/es7.symbol.async-iterator.js"
+          "id": 218,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.symbol.js",
+          "name": "./node_modules/core-js/library/modules/es6.symbol.js"
         }
       ],
       "failed": false,
@@ -32063,9 +32063,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-      "issuerId": 45,
-      "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+      "issuerId": 126,
+      "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
       "issuerPath": [
         {
           "id": null,
@@ -32083,9 +32083,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         }
       ],
       "failed": false,
@@ -32144,9 +32144,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-      "issuerId": 45,
-      "issuerName": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+      "issuerId": 126,
+      "issuerName": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
       "issuerPath": [
         {
           "id": null,
@@ -32164,9 +32164,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         }
       ],
       "failed": false,
@@ -34035,9 +34035,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 39,
@@ -34843,9 +34843,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-      "issuerId": 212,
-      "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+      "issuerId": 204,
+      "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
       "issuerPath": [
         {
           "id": null,
@@ -34878,9 +34878,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 212,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+          "id": 204,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "name": "./node_modules/core-js/library/modules/es6.promise.js"
         }
       ],
       "failed": false,
@@ -35104,9 +35104,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-      "issuerId": 212,
-      "issuerName": "./node_modules/core-js/library/modules/es7.promise.finally.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+      "issuerId": 204,
+      "issuerName": "./node_modules/core-js/library/modules/es6.promise.js",
       "issuerPath": [
         {
           "id": null,
@@ -35139,9 +35139,9 @@
           "name": "./node_modules/core-js/library/fn/promise.js"
         },
         {
-          "id": 212,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es7.promise.finally.js",
-          "name": "./node_modules/core-js/library/modules/es7.promise.finally.js"
+          "id": 204,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/core-js/library/modules/es6.promise.js",
+          "name": "./node_modules/core-js/library/modules/es6.promise.js"
         }
       ],
       "failed": false,
@@ -35805,9 +35805,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-      "issuerId": 113,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+      "issuerId": 73,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
       "issuerPath": [
         {
           "id": null,
@@ -35850,9 +35850,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 113,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+          "id": 73,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_writable.js"
         }
       ],
       "failed": false,
@@ -35902,9 +35902,9 @@
       "chunks": [
         0
       ],
-      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-      "issuerId": 113,
-      "issuerName": "./node_modules/readable-stream/lib/_stream_readable.js",
+      "issuer": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+      "issuerId": 73,
+      "issuerName": "./node_modules/readable-stream/lib/_stream_writable.js",
       "issuerPath": [
         {
           "id": null,
@@ -35947,9 +35947,9 @@
           "name": "./node_modules/readable-stream/readable-browser.js"
         },
         {
-          "id": 113,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_readable.js",
-          "name": "./node_modules/readable-stream/lib/_stream_readable.js"
+          "id": 73,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/readable-stream/lib/_stream_writable.js",
+          "name": "./node_modules/readable-stream/lib/_stream_writable.js"
         }
       ],
       "failed": false,
@@ -36629,7 +36629,7 @@
       "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
       "index": 100,
       "index2": 275,
-      "size": 7267,
+      "size": 7204,
       "cacheable": true,
       "built": true,
       "optional": false,
@@ -36687,7 +36687,7 @@
         "ModuleConcatenation bailout: Module uses injected variables (Buffer)"
       ],
       "depth": 2,
-      "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport BitcoinRPCProvider from './BitcoinRPCProvider';\nimport Transport from '@ledgerhq/hw-transport-u2f'; // import Transport from '@ledgerhq/hw-transport-node-hid'\n\nimport LedgerBtc from '@ledgerhq/hw-app-btc';\n\nvar BitcoinLedgerProvider =\n/*#__PURE__*/\nfunction (_BitcoinRPCProvider) {\n  _inherits(BitcoinLedgerProvider, _BitcoinRPCProvider);\n\n  function BitcoinLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, BitcoinLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(BitcoinLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerBtc = false;\n    _this._derivationPath = \"44'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(BitcoinLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerBtc) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerBtc = new LedgerBtc(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, bitcoinAddress;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerBtc.getWalletPublicKey(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                bitcoinAddress = _ref.bitcoinAddress;\n                return _context3.abrupt(\"return\", [bitcoinAddress]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message, from) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerBtc.signMessageNew(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2, _x3) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return BitcoinLedgerProvider;\n}(BitcoinRPCProvider);\n\nexport { BitcoinLedgerProvider as default };"
+      "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport Transport from '@alias/ledger-transport';\nimport LedgerBtc from '@ledgerhq/hw-app-btc';\nimport BitcoinRPCProvider from './BitcoinRPCProvider';\n\nvar BitcoinLedgerProvider =\n/*#__PURE__*/\nfunction (_BitcoinRPCProvider) {\n  _inherits(BitcoinLedgerProvider, _BitcoinRPCProvider);\n\n  function BitcoinLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, BitcoinLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(BitcoinLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerBtc = false;\n    _this._derivationPath = \"44'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(BitcoinLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerBtc) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerBtc = new LedgerBtc(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, bitcoinAddress;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerBtc.getWalletPublicKey(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                bitcoinAddress = _ref.bitcoinAddress;\n                return _context3.abrupt(\"return\", [bitcoinAddress]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message, from) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerBtc.signMessageNew(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2, _x3) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return BitcoinLedgerProvider;\n}(BitcoinRPCProvider);\n\nexport { BitcoinLedgerProvider as default };"
     },
     {
       "id": 126,
@@ -36736,7 +36736,7 @@
           "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "type": "harmony side effect evaluation",
           "userRequest": "@ledgerhq/hw-app-btc",
-          "loc": "26:0-45"
+          "loc": "24:0-45"
         },
         {
           "moduleId": 125,
@@ -36745,7 +36745,7 @@
           "moduleName": "./src/providers/bitcoin/BitcoinLedgerProvider.js",
           "type": "harmony import specifier",
           "userRequest": "@ledgerhq/hw-app-btc",
-          "loc": "65:38-47"
+          "loc": "64:38-47"
         }
       ],
       "usedExports": [
@@ -36764,7 +36764,7 @@
       "name": "./src/providers/ethereum/EthereumLedgerProvider.js",
       "index": 279,
       "index2": 279,
-      "size": 7242,
+      "size": 7179,
       "cacheable": true,
       "built": true,
       "optional": false,
@@ -36822,7 +36822,7 @@
         "ModuleConcatenation bailout: Module uses injected variables (Buffer)"
       ],
       "depth": 2,
-      "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport EthereumRPCProvider from './EthereumRPCProvider';\nimport Transport from '@ledgerhq/hw-transport-u2f'; // import Transport from '@ledgerhq/hw-transport-node-hid'\n\nimport LedgerEth from '@ledgerhq/hw-app-eth';\n\nvar EthereumLedgerProvider =\n/*#__PURE__*/\nfunction (_EthereumRPCProvider) {\n  _inherits(EthereumLedgerProvider, _EthereumRPCProvider);\n\n  function EthereumLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, EthereumLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(EthereumLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerEth = false;\n    _this._derivationPath = \"44'/60'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(EthereumLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerEth) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerEth = new LedgerEth(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, address;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerEth.getAddress(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                address = _ref.address;\n                return _context3.abrupt(\"return\", [address]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerEth.signPersonalMessage(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return EthereumLedgerProvider;\n}(EthereumRPCProvider);\n\nexport { EthereumLedgerProvider as default };"
+      "source": "function _typeof(obj) { if (typeof Symbol === \"function\" && typeof Symbol.iterator === \"symbol\") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === \"function\" && obj.constructor === Symbol && obj !== Symbol.prototype ? \"symbol\" : typeof obj; }; } return _typeof(obj); }\n\nfunction asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }\n\nfunction _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"next\", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, \"throw\", err); } _next(undefined); }); }; }\n\nfunction _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }\n\nfunction _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if (\"value\" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }\n\nfunction _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }\n\nfunction _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === \"object\" || typeof call === \"function\")) { return call; } return _assertThisInitialized(self); }\n\nfunction _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\"); } return self; }\n\nfunction _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }\n\nfunction _inherits(subClass, superClass) { if (typeof superClass !== \"function\" && superClass !== null) { throw new TypeError(\"Super expression must either be null or a function\"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }\n\nfunction _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }\n\nimport Transport from '@alias/ledger-transport';\nimport LedgerEth from '@ledgerhq/hw-app-eth';\nimport EthereumRPCProvider from './EthereumRPCProvider';\n\nvar EthereumLedgerProvider =\n/*#__PURE__*/\nfunction (_EthereumRPCProvider) {\n  _inherits(EthereumLedgerProvider, _EthereumRPCProvider);\n\n  function EthereumLedgerProvider(uri, user, pass) {\n    var _this;\n\n    _classCallCheck(this, EthereumLedgerProvider);\n\n    _this = _possibleConstructorReturn(this, _getPrototypeOf(EthereumLedgerProvider).call(this, uri, user, pass));\n    _this._ledgerEth = false;\n    _this._derivationPath = \"44'/60'/0'/0'/0\";\n    return _this;\n  }\n\n  _createClass(EthereumLedgerProvider, [{\n    key: \"_connectToLedger\",\n    value: function () {\n      var _connectToLedger2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee() {\n        var transport;\n        return regeneratorRuntime.wrap(function _callee$(_context) {\n          while (1) {\n            switch (_context.prev = _context.next) {\n              case 0:\n                if (this._ledgerEth) {\n                  _context.next = 5;\n                  break;\n                }\n\n                _context.next = 3;\n                return Transport.create();\n\n              case 3:\n                transport = _context.sent;\n                this._ledgerEth = new LedgerEth(transport);\n\n              case 5:\n              case \"end\":\n                return _context.stop();\n            }\n          }\n        }, _callee, this);\n      }));\n\n      return function _connectToLedger() {\n        return _connectToLedger2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"_updateDerivationPath\",\n    value: function () {\n      var _updateDerivationPath2 = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee2(path) {\n        return regeneratorRuntime.wrap(function _callee2$(_context2) {\n          while (1) {\n            switch (_context2.prev = _context2.next) {\n              case 0:\n                this._derivationPath = path;\n\n              case 1:\n              case \"end\":\n                return _context2.stop();\n            }\n          }\n        }, _callee2, this);\n      }));\n\n      return function _updateDerivationPath(_x) {\n        return _updateDerivationPath2.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"getAddresses\",\n    value: function () {\n      var _getAddresses = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee3() {\n        var _ref, address;\n\n        return regeneratorRuntime.wrap(function _callee3$(_context3) {\n          while (1) {\n            switch (_context3.prev = _context3.next) {\n              case 0:\n                _context3.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                _context3.next = 4;\n                return this._ledgerEth.getAddress(this._derivationPath);\n\n              case 4:\n                _ref = _context3.sent;\n                address = _ref.address;\n                return _context3.abrupt(\"return\", [address]);\n\n              case 7:\n              case \"end\":\n                return _context3.stop();\n            }\n          }\n        }, _callee3, this);\n      }));\n\n      return function getAddresses() {\n        return _getAddresses.apply(this, arguments);\n      };\n    }()\n  }, {\n    key: \"signMessage\",\n    value: function () {\n      var _signMessage = _asyncToGenerator(\n      /*#__PURE__*/\n      regeneratorRuntime.mark(function _callee4(message) {\n        var hex;\n        return regeneratorRuntime.wrap(function _callee4$(_context4) {\n          while (1) {\n            switch (_context4.prev = _context4.next) {\n              case 0:\n                _context4.next = 2;\n                return this._connectToLedger();\n\n              case 2:\n                hex = Buffer.from(message).toString('hex');\n                return _context4.abrupt(\"return\", this._ledgerEth.signPersonalMessage(this._derivationPath, hex));\n\n              case 4:\n              case \"end\":\n                return _context4.stop();\n            }\n          }\n        }, _callee4, this);\n      }));\n\n      return function signMessage(_x2) {\n        return _signMessage.apply(this, arguments);\n      };\n    }()\n  }]);\n\n  return EthereumLedgerProvider;\n}(EthereumRPCProvider);\n\nexport { EthereumLedgerProvider as default };"
     },
     {
       "id": 128,
@@ -36871,7 +36871,7 @@
           "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "type": "harmony side effect evaluation",
           "userRequest": "@ledgerhq/hw-app-eth",
-          "loc": "26:0-45"
+          "loc": "24:0-45"
         },
         {
           "moduleId": 127,
@@ -36880,7 +36880,7 @@
           "moduleName": "./src/providers/ethereum/EthereumLedgerProvider.js",
           "type": "harmony import specifier",
           "userRequest": "@ledgerhq/hw-app-eth",
-          "loc": "65:38-47"
+          "loc": "64:38-47"
         }
       ],
       "usedExports": [
@@ -43719,9 +43719,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 69,
@@ -43787,9 +43787,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 69,
@@ -43923,9 +43923,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 39,
@@ -43991,9 +43991,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 39,
@@ -44064,9 +44064,9 @@
           "name": "./src/providers/bitcoin/BitcoinLedgerProvider.js"
         },
         {
-          "id": 45,
-          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js",
-          "name": "./node_modules/@ledgerhq/hw-transport-u2f/lib/TransportU2F.js"
+          "id": 126,
+          "identifier": "/Users/harsh/Work/consensys/chainabstractionlayer/node_modules/@ledgerhq/hw-app-btc/lib/Btc.js",
+          "name": "./node_modules/@ledgerhq/hw-app-btc/lib/Btc.js"
         },
         {
           "id": 39,
