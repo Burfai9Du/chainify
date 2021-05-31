@@ -1,0 +1,47 @@
+{
+  "name": "@liquality/bitcoin-cash-rest-api-provider",
+  "version": "1.1.9",
+  "description": "",
+  "module": "dist/index.js",
+  "main": "dist/index.js",
+  "types": "dist/lib/index.d.ts",
+  "directories": {
+    "dist": "dist",
+    "src": "lib"
+  },
+  "files": [
+    "dist",
+    "lib"
+  ],
+  "scripts": {
+    "build": "webpack --config ../../webpack/webpack.config.js"
+  },
+  "author": "Liquality <info@liquality.io>",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/runtime": "^7.12.1",
+    "@liquality/bitcoin-networks": "^1.1.9",
+    "@liquality/bitcoin-utils": "^1.1.9",
+    "@liquality/crypto": "^1.1.9",
+    "@liquality/errors": "^1.1.9",
+    "@liquality/node-provider": "^1.1.9",
+    "@liquality/types": "^1.1.9",
+    "@liquality/utils": "^1.1.9",
+    "bignumber.js": "^9.0.0"
+  },
+  "homepage": "https://github.com/liquality/chainabstractionlayer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liquality/chainabstractionlayer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liquality/chainabstractionlayer/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "nock": "^13.0.11"
+  },
+  "sideEffects": false
+}
