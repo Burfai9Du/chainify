@@ -4,7 +4,8 @@
         "outDir": "./dist",
         "baseUrl": "./",
         "rootDir": "./",
-        "esModuleInterop": true
+        "esModuleInterop": true,
+        "noImplicitAny": false // we need that for lib/typechain
     },
     "include": ["lib"]
 }
