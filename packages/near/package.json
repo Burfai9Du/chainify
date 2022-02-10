@@ -16,6 +16,7 @@
     },
     "dependencies": {
         "@liquality/client": "workspace:*",
+        "@liquality/errors": "workspace:*",
         "@liquality/types": "workspace:*",
         "@liquality/utils": "workspace:*",
         "bn.js": "^5.2.0",
