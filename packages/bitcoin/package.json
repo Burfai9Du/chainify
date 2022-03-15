@@ -18,6 +18,7 @@
         "@liquality/client": "workspace:*",
         "@liquality/errors": "workspace:*",
         "@liquality/types": "workspace:*",
+        "@liquality/utils": "workspace:*",
         "@types/bip32": "^2.0.0",
         "@types/bip39": "^3.0.0",
         "@types/bitcoinjs-lib": "^5.0.0",
